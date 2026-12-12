@@ -1,0 +1,91 @@
+{
+  "meta": {
+    "title": "Template Bank Soal Tambahan - BIN-CAT Simulator",
+    "description": "Format JSON untuk mengimpor soal TWK, TIU (Verbal, Numerik, Figural SVG), dan TKP ke dalam BIN-CAT HTML Simulator.",
+    "targetInstansi": "Badan Intelijen Negara (BIN)",
+    "targetJabatan": "Penata Kelola Intelijen Ahli Pertama",
+    "aturan": {
+      "TWK_TIU": "Wajib memiliki field 'answer' ('A'..'E'). Benar = +5, Salah = 0.",
+      "TKP": "Wajib memiliki field 'scores' dengan bobot 1-5 untuk setiap opsi A-E.",
+      "TIU_Figural": "Opsional field 'svgPrompt' dan opsi berbentuk { 'label': '...', 'svg': '<svg ...>...</svg>' }."
+    }
+  },
+  "questions": [
+    {
+      "id": "TPL-TWK-01",
+      "subtest": "TWK",
+      "category": "Integritas",
+      "question": "Dalam penyusunan laporan realisasi anggaran pada Biro Perencanaan dan Keuangan BIN, seorang analis menemukan selisih pencatatan belanja operasional yang disarankan oleh rekan kerjanya untuk 'disesuaikan' agar penyerapan terlihat 100%. Tindakan yang paling mencerminkan nilai integritas ASN adalah...",
+      "options": {
+        "A": "Menyetujui penyesuaian angka sementara dengan catatan diperbaiki pada triwulan berikutnya",
+        "B": "Melaporkan realisasi sesuai bukti pertanggungjawaban riil dan meminta koreksi melalui mekanisme revisi atau pengembalian kas negara yang sah",
+        "C": "Mengikuti arahan rekan kerja selama selisih tersebut masih berada di bawah batas toleransi audit internal",
+        "D": "Menunda penyerahan laporan evaluasi tanpa memberikan keterangan agar tidak disalahkan pimpinan",
+        "E": "Meminta bendahara menandatangani surat pernyataan tanggung jawab mutlak untuk menutupi selisih"
+      },
+      "answer": "B",
+      "explanation": "Integritas menuntut kejujuran, transparansi, dan kepatuhan terhadap aturan perbendaharaan negara. Pelaporan APBN/DIPA wajib berbasis bukti riil (at cost) dan mekanisme perbaikan resmi, bukan manipulasi angka penyerapan."
+    },
+    {
+      "id": "TPL-TIU-01",
+      "subtest": "TIU",
+      "category": "Numerik - Soal Cerita Anggaran",
+      "question": "Sebuah subbagian menerima pagu DIPA sebesar Rp250.000.000 untuk kegiatan evaluasi tahunan. Jika pada semester I terserap 44% dan pada triwulan III terserap Rp65.000.000, berapa persen sisa pagu yang belum terserap hingga akhir triwulan III?",
+      "options": {
+        "A": "24%",
+        "B": "28%",
+        "C": "30%",
+        "D": "32%",
+        "E": "36%"
+      },
+      "answer": "C",
+      "explanation": "Penyerapan triwulan III dalam persen = (65.000.000 / 250.000.000) x 100% = 26%. Total serapan hingga akhir triwulan III = 44% + 26% = 70%. Maka sisa pagu yang belum terserap = 100% - 70% = 30%."
+    },
+    {
+      "id": "TPL-TIU-FIG-01",
+      "subtest": "TIU",
+      "category": "Figural - Serial Gambar",
+      "question": "Perhatikan pola perubahan persegi kecil berwarna biru di dalam kotak. Manakah gambar yang tepat untuk mengisi tanda tanya (?)?",
+      "svgPrompt": "<svg viewBox='0 0 470 104' class='w-full max-w-xl mx-auto'><g transform='translate(5,7)'><rect width='90' height='90' rx='6' fill='#ffffff' stroke='#334155' stroke-width='2'/><rect x='12' y='12' width='22' height='22' fill='#1d4ed8'/></g><text x='103' y='57' font-size='18' fill='#64748b'>→</text><g transform='translate(120,7)'><rect width='90' height='90' rx='6' fill='#ffffff' stroke='#334155' stroke-width='2'/><rect x='56' y='12' width='22' height='22' fill='#1d4ed8'/></g><text x='218' y='57' font-size='18' fill='#64748b'>→</text><g transform='translate(235,7)'><rect width='90' height='90' rx='6' fill='#ffffff' stroke='#334155' stroke-width='2'/><rect x='56' y='56' width='22' height='22' fill='#1d4ed8'/></g><text x='333' y='57' font-size='18' fill='#64748b'>→</text><g transform='translate(350,7)'><rect width='90' height='90' rx='6' fill='#f8fafc' stroke='#2563eb' stroke-width='2' stroke-dasharray='5,4'/><text x='45' y='60' text-anchor='middle' font-size='28' font-weight='bold' fill='#2563eb'>?</text></g></svg>",
+      "options": {
+        "A": {
+          "label": "Pojok kiri atas",
+          "svg": "<svg viewBox='0 0 90 90' class='w-20 h-20'><rect width='90' height='90' rx='6' fill='#fff' stroke='#334155' stroke-width='2'/><rect x='12' y='12' width='22' height='22' fill='#1d4ed8'/></svg>"
+        },
+        "B": {
+          "label": "Pojok kiri bawah",
+          "svg": "<svg viewBox='0 0 90 90' class='w-20 h-20'><rect width='90' height='90' rx='6' fill='#fff' stroke='#334155' stroke-width='2'/><rect x='12' y='56' width='22' height='22' fill='#1d4ed8'/></svg>"
+        },
+        "C": {
+          "label": "Tengah kotak",
+          "svg": "<svg viewBox='0 0 90 90' class='w-20 h-20'><rect width='90' height='90' rx='6' fill='#fff' stroke='#334155' stroke-width='2'/><rect x='34' y='34' width='22' height='22' fill='#1d4ed8'/></svg>"
+        },
+        "D": {
+          "label": "Pojok kanan bawah",
+          "svg": "<svg viewBox='0 0 90 90' class='w-20 h-20'><rect width='90' height='90' rx='6' fill='#fff' stroke='#334155' stroke-width='2'/><rect x='56' y='56' width='22' height='22' fill='#1d4ed8'/></svg>"
+        },
+        "E": {
+          "label": "Pojok kanan atas",
+          "svg": "<svg viewBox='0 0 90 90' class='w-20 h-20'><rect width='90' height='90' rx='6' fill='#fff' stroke='#334155' stroke-width='2'/><rect x='56' y='12' width='22' height='22' fill='#1d4ed8'/></svg>"
+        }
+      },
+      "answer": "B",
+      "explanation": "Persegi kecil biru bergerak searah jarum jam dari pojok kiri atas -> kanan atas -> kanan bawah -> selanjutnya pasti berada di pojok kiri bawah (Opsi B)."
+    },
+    {
+      "id": "TPL-TKP-01",
+      "subtest": "TKP",
+      "category": "TIK",
+      "question": "Sebagai lulusan Sistem Informasi di Subbagian Evaluasi dan Pelaporan, Anda diminta mengintegrasikan data realisasi anggaran dari beberapa unit kerja, namun file yang dikirim staf masih berupa PDF scan tidak seragam sehingga menghambat rekapitulasi menjelang tenggat waktu pimpinan. Langkah Anda adalah...",
+      "options": {
+        "A": "Mengembalikan semua berkas dan meminta seluruh unit mengetik ulang ke format Excel sebelum Anda proses",
+        "B": "Tetap merekap secara manual satu per satu semampunya meski berisiko melewati tenggat waktu",
+        "C": "Menyusun template formulir terstandar sekaligus membuat skrip/otomasi konversi dan validasi data agar rekap tepat waktu dan dapat dipakai berkelanjutan",
+        "D": "Meminta bantuan bagian TI pusat untuk mengerjakan seluruh rekapitulasi anggaran subbagian Anda",
+        "E": "Mengisi perkiraan angka sementara dari bulan lalu sambil menunggu data lengkap menyusul"
+      },
+      "scores": { "A": 2, "B": 3, "C": 5, "D": 4, "E": 1 },
+      "explanation": "Aspek TIK menilai kemampuan memanfaatkan teknologi secara kreatif, solutif, dan berkelanjutan. Opsi C (skor 5) menyelesaikan kendala saat ini dengan otomasi sekaligus membangun standar untuk periode berikutnya. Opsi E (skor 1) melanggar akurasi data pelaporan negara."
+    }
+  ]
+}
